@@ -79,6 +79,16 @@
     50% { transform:scale(1.025); }
   }
   footer { margin-top:28px; color:#bcd9fb; font-size:13px; font-weight:600; letter-spacing:.4px; }
+  details.afiliado { background:rgba(255,255,255,.97); border-radius:20px; margin-bottom:14px; box-shadow:0 10px 26px rgba(0,0,0,.28); color:#0a2a57; overflow:hidden; }
+  details.afiliado summary { display:flex; align-items:center; gap:14px; text-align:left; padding:16px 18px; cursor:pointer; list-style:none; }
+  details.afiliado summary::-webkit-details-marker { display:none; }
+  details.afiliado .icone { flex:0 0 50px; width:50px; height:50px; border-radius:16px; font-size:26px; display:flex; align-items:center; justify-content:center; background:linear-gradient(145deg,#e3f0ff,#c4defe); }
+  details.afiliado .titulo { font-size:18px; font-weight:800; line-height:1.15; }
+  details.afiliado small { display:block; font-size:13px; color:#4d6f9c; margin-top:3px; }
+  details.afiliado .seta { margin-left:auto; font-size:22px; font-weight:800; color:#0b5ed7; transition:transform .15s ease; }
+  details.afiliado[open] .seta { transform:rotate(90deg); }
+  .sublinks { display:flex; gap:8px; flex-wrap:wrap; padding:0 18px 16px 82px; }
+  .sublinks a { font-size:13px; font-weight:700; color:#0b5ed7; background:#e3f0ff; border-radius:999px; padding:7px 12px; text-decoration:none; }
 </style>
 </head>
 <body>
@@ -127,23 +137,18 @@
     <span class="seta">›</span>
   </a>
 
-  <a class="btn" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0343S109069002" target="_blank" rel="noopener">
-    <span class="icone">💰</span>
-    <span><span class="titulo">Quer divulgar e ganhar 30%? Afilie-se</span><small>Plano Básico R$ 197 — comissão de 30%</small></span>
-    <span class="seta">›</span>
-  </a>
-
-  <a class="btn" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0378S109069080" target="_blank" rel="noopener">
-    <span class="icone">💰</span>
-    <span><span class="titulo">Quer divulgar e ganhar 30%? Afilie-se</span><small>Plano Intermediário R$ 297 — comissão de 30%</small></span>
-    <span class="seta">›</span>
-  </a>
-
-  <a class="btn" href="https://affiliate.hotmart.com/affiliate-recruiting/view/0390S109069101" target="_blank" rel="noopener">
-    <span class="icone">💰</span>
-    <span><span class="titulo">Quer divulgar e ganhar 30%? Afilie-se</span><small>Plano Completo R$ 497 — comissão de 30%</small></span>
-    <span class="seta">›</span>
-  </a>
+  <details class="afiliado">
+    <summary>
+      <span class="icone">💰</span>
+      <span><span class="titulo">Quer divulgar e ganhar 30%? Afilie-se</span><small>Toque e escolha o plano</small></span>
+      <span class="seta">›</span>
+    </summary>
+    <div class="sublinks">
+      <a href="https://affiliate.hotmart.com/affiliate-recruiting/view/0343S109069002" target="_blank" rel="noopener">Básico R$ 197</a>
+      <a href="https://affiliate.hotmart.com/affiliate-recruiting/view/0378S109069080" target="_blank" rel="noopener">Intermediário R$ 297</a>
+      <a href="https://affiliate.hotmart.com/affiliate-recruiting/view/0390S109069101" target="_blank" rel="noopener">Completo R$ 497</a>
+    </div>
+  </details>
 
   <footer>FILIPE IMPORTADOS © 2026</footer>
 </div>
