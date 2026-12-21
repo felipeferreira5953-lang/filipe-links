@@ -10,6 +10,8 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lojafilipeimportados.vercel.app/">
 <meta property="og:image" content="https://lojafilipeimportados.vercel.app/icon-512.png">
+<link rel="canonical" href="https://lojafilipeimportados.vercel.app/">
+<link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="Filipe Importados">
@@ -93,7 +95,7 @@
 </head>
 <body>
 <div class="wrap">
-  <img class="avatar" src="icon-512.png" alt="Filipe Importados">
+  <img class="avatar" src="panda-208.jpg" alt="Filipe Importados" width="104" height="104" fetchpriority="high" decoding="async">
   <h1>Filipe<br>Importados</h1>
   <p class="sub">Eletrônicos, perfumes, calçados e acessórios</p>
   <div class="badges">
@@ -150,7 +152,19 @@
     </div>
   </details>
 
+  <button id="compartilhar" type="button" style="margin-top:22px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);color:#fff;font:inherit;font-weight:700;font-size:14px;padding:10px 20px;border-radius:999px;cursor:pointer">Compartilhar esta página</button>
   <footer>FILIPE IMPORTADOS © 2026</footer>
 </div>
+<script>
+// JavaScript leve: compartilhar/copiar o link (sem biblioteca, sem peso extra)
+document.getElementById('compartilhar').addEventListener('click', async function () {
+  var dados = { title: 'Filipe Importados', text: 'Loja, achados e WhatsApp da Filipe Importados', url: location.href };
+  try {
+    if (navigator.share) { await navigator.share(dados); return; }
+    await navigator.clipboard.writeText(dados.url);
+    this.textContent = 'Link copiado ✓';
+  } catch (e) { /* usuário cancelou: não faz nada */ }
+});
+</script>
 </body>
 </html>
